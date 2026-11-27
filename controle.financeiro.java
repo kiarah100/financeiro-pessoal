@@ -5,4 +5,3 @@ public class Programa {
         
         double pagamento = 420.0;
     }
-}
